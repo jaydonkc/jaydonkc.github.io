@@ -79,5 +79,22 @@
     </section>
     <footer>San Luis Obispo, California.</footer>
   </main>
+  <script>
+    if (window.location.origin === 'https://jaydon.is-a.dev') {
+      window.va = window.va || function () {
+        (window.vaq = window.vaq || []).push(arguments);
+      };
+      const analytics = document.createElement('script');
+      analytics.src = '/_vercel/insights/script.js';
+      analytics.async = true;
+      document.head.append(analytics);
+    } else if (window.location.origin === 'https://jaydonkc.github.io') {
+      const analytics = document.createElement('script');
+      analytics.type = 'module';
+      analytics.src = 'https://static.cloudflareinsights.com/beacon.min.js';
+      analytics.dataset.cfBeacon = '{"token":"defa4453288c402eb351d0a899b1dc3e"}';
+      document.head.append(analytics);
+    }
+  </script>
 </body>
 </html>
