@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="CSUB Procurement Assistant — architecture and project notes by Jaydon Chen.">
+  <link rel="canonical" href="https://jaydon.is-a.dev/projects/procurement.html">
+  <title>CSUB Procurement Assistant — Jaydon Chen</title>
+  <link rel="stylesheet" href="../styles.css?v=personal-blue-1">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="identity" href="../">jaydon chen</a>
+      <nav class="links" aria-label="Contact and profiles"><a href="mailto:jaydonkchen@gmail.com">Email</a><a href="https://github.com/jaydonkc">GitHub</a><a href="https://www.linkedin.com/in/jaydon-chen/">LinkedIn</a><a href="../assets/jaydon-chen-resume.pdf">Résumé</a></nav>
+    </div>
+  </header>
+  <main id="main" tabindex="-1" class="page project-page">
+    <a class="back-link" href="../">All projects</a>
+    <header>
+      <h1>CSUB Procurement Assistant</h1>
+      <p>A role-aware assistant that helps people navigate university purchasing, with answers linked to policy and training material.</p>
+      <p><a href="https://github.com/jaydonkc/csub-procurement-assistant">Source code</a></p>
+    </header>
+    <h2>What it does</h2>
+    <ul>
+      <li>Retrieves relevant purchasing policy and training references.</li>
+      <li>Uses the requester’s role and question to guide the response.</li>
+      <li>Provides source citations and timestamped references to training videos.</li>
+    </ul>
+    <h2>Implementation</h2>
+    <p>React provides the interface. A Python backend runs on AWS Lambda, with Amazon Bedrock for retrieval and grounded responses.</p>
+    <p>The repository includes the frontend, backend, infrastructure, and grounding tests.</p>
+    <p class="technology">React, Python, AWS Lambda, Amazon Bedrock</p>
+    <footer><a href="../">Back to all projects</a></footer>
+  </main>
+</body>
+</html>
