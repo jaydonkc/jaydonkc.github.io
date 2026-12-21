@@ -1,84 +1,150 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Jaydon Chen — computer science at Cal Poly, applied AI, bioinformatics, and software projects.">
-  <meta name="theme-color" content="#183b60">
-  <link rel="canonical" href="https://jaydon.is-a.dev/">
-  <link rel="icon" type="image/png" sizes="32x32" href="bitmap-jc-padded-32.png">
-  <link rel="icon" type="image/svg+xml" sizes="any" href="bitmap-jc-padded.svg">
-  <title>Jaydon Chen</title>
-  <link rel="stylesheet" href="styles.css?v=personal-blue-8">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="canonical" href="https://jaydon.is-a.dev/">
+<title>Jaydon Chen</title>
+<meta name="description" content="Jaydon Chen — computer science at Cal Poly San Luis Obispo, deep learning, bioinformatics and community projects.">
+<link rel="icon" type="image/png" sizes="32x32" href="bitmap-jc-padded-32.png">
+<link rel="icon" type="image/svg+xml" sizes="any" href="bitmap-jc-padded.svg">
+<style>
+*{box-sizing:border-box}
+body{margin:0;color:#30353b;background:#fff;font:16px/1.56 "Helvetica Neue",Arial,sans-serif}
+main{max-width:850px;margin:auto;padding:clamp(24px,4vw,48px) 32px 80px}
+h1,h2{font-family:Georgia,serif;font-weight:normal;color:#172b43;line-height:1.2}
+h1{font-size:34px;letter-spacing:-.9px;margin:0}
+h2{font-size:26px;letter-spacing:-.45px;margin:0 0 18px;padding-bottom:8px;border-bottom:1px solid #dce1e6}
+p,ul{margin:0;padding:0}
+a{color:#155da0;text-decoration:none}
+a:hover,a:focus-visible{text-decoration:underline;text-underline-offset:3px}
+header{display:flow-root}
+.portrait{float:right;width:164px;aspect-ratio:1;overflow:hidden;margin:6px 0 4px 38px}
+.portrait img{display:block;width:100%;height:auto;filter:url(#portrait-grade)}
+header p+p{margin-top:9px}
+.masthead,nav,nav a{display:flex;align-items:center}
+.masthead{justify-content:space-between;border-bottom:1px solid #dce1e6;padding-bottom:14px;margin-bottom:26px}
+h1 a,nav a{color:#172b43}
+nav{gap:6px}
+nav a{width:36px;height:40px;justify-content:center}
+nav svg{width:21px;height:21px;fill:currentColor}
+nav a:hover{color:#155da0}
+.work ul{padding-left:1.15em}
+.work li{list-style:disc;padding-left:3px}
+.work li::marker{color:#536f8c;font-size:.9em}
+section{margin-top:36px}
+li{list-style:none}
+li+li{margin-top:19px}
+h3{font-size:16.5px;line-height:1.45;margin:0 0 2px;font-weight:600}
+h3{color:#1b2837}
+.links,small{font-size:14.5px}
+.links{display:flex;gap:12px;margin-top:3px}
+small{color:#606c79;display:block}
+.readings li+li{margin-top:13px}
+.background li+li{margin-top:6px}
+@media(max-width:640px){
+main{padding:32px 21px 56px}
+.portrait{width:clamp(136px,36vw,164px);margin:4px 0 10px 18px}
+h1{font-size:28px}
+h2{font-size:24px}
+section{margin-top:30px}
+.masthead{margin-bottom:20px}
+}
+@media(max-width:359px){
+.portrait{float:none;width:164px;margin:0 auto 18px}
+nav{gap:0}
+h1{font-size:25px}
+}
+a:focus-visible{outline:2px solid #155da0;outline-offset:4px}
+@media(prefers-reduced-motion:no-preference){
+  a{transition:color 150ms ease}
+}
+</style>
 </head>
 <body>
-  <a class="skip-link" href="#main">Skip to content</a>
-  <header class="site-header">
-    <div class="header-inner">
-      <h1 class="identity"><a href="./">jaydon chen</a></h1>
-      <nav class="profiles" aria-label="Social profiles">
-        <a href="https://github.com/jaydonkc" aria-label="GitHub" title="GitHub">
-          <svg width="20" height="20" aria-hidden="true" focusable="false"><use href="assets/profile-icons.svg#github"/></svg>
-        </a>
-        <a href="https://www.linkedin.com/in/jaydon-chen/" aria-label="LinkedIn" title="LinkedIn">
-          <svg width="20" height="20" aria-hidden="true" focusable="false"><use href="assets/profile-icons.svg#linkedin"/></svg>
-        </a>
-      </nav>
-    </div>
-  </header>
-  <div class="page-surface">
-    <main id="main" tabindex="-1" class="page">
-      <section class="intro" aria-labelledby="me-title">
-        <img class="portrait" src="assets/jaydon-train-portrait.jpg" width="120" height="120" alt="Jaydon Chen on a train at sunset">
-        <div class="intro-copy">
-          <h2 id="me-title">about me</h2>
-          <p>I study computer science at Cal Poly San Luis Obispo. I’m interested in using deep learning to better understand human biology and help find better ways to diagnose and treat disease. I also like building things that make life a little easier for people in my community.</p>
-          <p>You can reach me at <a href="mailto:jaydonkchen@gmail.com">jaydonkchen@gmail.com</a>.</p>
-        </div>
-      </section>
-      <section aria-labelledby="projects-title">
-        <h2 id="projects-title">selected work</h2>
-        <ul class="project-list">
-          <li>
-            <h3><a href="https://github.com/jaydonkc/birg-predictor">BIRG Predictor</a></h3>
-            <p>A research tool for estimating the effects of human genetic variants that change one amino acid in a protein. We compared its predictions with EVEE on 10,000 variants held out of training and development.</p>
-          </li>
-          <li>
-            <h3><a href="https://github.com/jaydonkc/csub-procurement-assistant">CSUB Procurement Assistant</a></h3>
-            <p>Our Procure Ducktives team built a role-aware assistant for university purchasing questions, with policy citations and timestamped training references. Built with React, Python, AWS Lambda, and Amazon Bedrock. (<a href="https://dxhub.calpoly.edu/ai-summer-camp-archive/2026-csu-ai-summer-camp-projects/procure-ducktives-csu/">Cal Poly DxHub project write-up</a>)</p>
-          </li>
-          <li>
-            <h3><a href="https://github.com/codebox-calpoly/PolyBuys">PolyBuys</a></h3>
-            <p>An iOS marketplace for verified Cal Poly students. In my former role as a CodeBox project lead, I worked with a nine-person team on marketplace features and launch readiness. (<a href="https://polybuys.com">website</a>, <a href="https://apps.apple.com/us/app/polybuys/id6760382206">App Store</a>)</p>
-          </li>
-        </ul>
-      </section>
-      <section aria-labelledby="research-title">
-        <h2 id="research-title">more research</h2>
-        <ul class="project-list">
-          <li>
-            <h3><a href="assets/a1c-in-context-poster.png">A1c in Context</a></h3>
-            <p>At Cal Poly, we studied how A1c levels changed over time in patients receiving care for type 2 diabetes at SLO Noor Clinic, a local nonprofit that provides free medical care to uninsured adults.</p>
-          </li>
-          <li>
-            <h3><a href="assets/research-poster.png">CRISPR/Cas9 Editing of Hematopoietic Stem Cells to Express Progranulin</a></h3>
-            <p>Research poster from Stanford’s Gomez-Ospina Lab on progranulin expression in blood-forming stem cells.</p>
-          </li>
-        </ul>
-      </section>
-      <section aria-labelledby="background-title">
-        <h2 id="background-title">background</h2>
-        <ul class="background">
-          <li><strong>Cal Poly</strong>: B.S. in Computer Science, expected 2028.</li>
-          <li><strong>Hack4Impact</strong>: Tech Lead on a team <a href="https://github.com/hack4impact-calpoly/we-are-atascadero-pride">rebuilding a local nonprofit’s website</a> to make it easier to find events and sign up to volunteer.</li>
-          <li><strong>CodeBox</strong>: Former Project Lead.</li>
-          <li><strong>Bioinformatics at Cal Poly</strong>: Researcher developing and evaluating variant prediction models.</li>
-          <li><strong>Stanford Gomez-Ospina Lab</strong>: Student Researcher. Stem-cell and CRISPR research.</li>
-        </ul>
-      </section>
-      <footer>San Luis Obispo, California.</footer>
-    </main>
-  </div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <filter id="portrait-grade" color-interpolation-filters="sRGB">
+      <feComponentTransfer>
+        <feFuncR type="table" tableValues="0 .125 .318 .485 .61 .71 .81 .905 1"/>
+        <feFuncG type="table" tableValues="0 .12 .275 .424 .56 .675 .79 .9 1"/>
+        <feFuncB type="table" tableValues="0 .115 .25 .382 .52 .645 .765 .885 1"/>
+      </feComponentTransfer>
+    </filter>
+  </defs>
+</svg>
+<main>
+<header>
+<div class="masthead">
+<h1><a href="./">Jaydon Chen</a></h1>
+<nav aria-label="Contact and profiles">
+<a href="mailto:jaydonkchen@gmail.com" aria-label="Email Jaydon Chen" title="Email Jaydon Chen"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M3 3.5h18a2 2 0 0 1 2 2v13a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2v-13a2 2 0 0 1 2-2ZM3 6v2l9 6 9-6V6l-9 6Z"/></svg></a>
+<a href="https://github.com/jaydonkc" aria-label="GitHub"><svg width="19" height="19" aria-hidden="true"><use href="assets/profile-icons.svg#github"/></svg></a>
+<a href="https://www.linkedin.com/in/jaydon-chen/" aria-label="LinkedIn"><svg width="18" height="18" aria-hidden="true"><use href="assets/profile-icons.svg#linkedin"/></svg></a>
+</nav>
+</div>
+<div class="portrait"><img src="assets/portrait-close.jpg" width="1472" height="1472" alt="Jaydon Chen by the ocean"></div>
+<p>I study computer science at Cal Poly San Luis Obispo. I’m interested in using deep learning to better understand human biology and help find better ways to diagnose and treat disease.</p>
+<p>I also like building things that make life a little easier for people in my community.</p>
+</header>
+<section class="work">
+<h2>selected work</h2>
+<ul>
+<li>
+<h3>BIRG Predictor</h3>
+<p>At Cal Poly, I work on predicting the effects of genetic variants that change one amino acid in a protein. We compared our model with EVEE on 10,000 held-out variants.</p>
+<div class="links"><a href="https://github.com/jaydonkc/birg-predictor">Code</a></div>
+</li>
+<li>
+<h3>PolyBuys</h3>
+<p>An iOS marketplace for verified Cal Poly students. As a former project lead at CodeBox, I worked with a team of nine to get the app ready for launch.</p>
+<div class="links"><a href="https://github.com/codebox-calpoly/PolyBuys">Code</a><a href="https://polybuys.com">Website</a><a href="https://apps.apple.com/us/app/polybuys/id6760382206">App Store</a></div>
+</li>
+<li>
+<h3>H4I Nonprofit Website</h3>
+<p>I’m a tech lead at Cal Poly Hack4Impact. My team is rebuilding a local nonprofit’s website so people can find events and sign up to volunteer.</p>
+<div class="links"><a href="https://github.com/hack4impact-calpoly/we-are-atascadero-pride">Code</a></div>
+</li>
+<li>
+<h3>CSUB Procurement Assistant</h3>
+<p>A tool that answers university purchasing questions based on the employee’s role and links to the relevant policy or training video timestamp.</p>
+<div class="links"><a href="https://github.com/jaydonkc/csub-procurement-assistant">Code</a></div>
+</li>
+</ul>
+</section>
+<section>
+<h2>research posters</h2>
+<ul>
+<li><h3>A1c in Context</h3>
+<p>We studied how A1c levels changed over time for patients with type 2 diabetes at SLO Noor Clinic, a local nonprofit that provides free medical care to uninsured adults.</p>
+<div class="links"><a href="assets/a1c-in-context-poster.png" target="_blank" rel="noopener">Poster</a></div></li>
+<li><h3>CRISPR/Cas9 Editing of Hematopoietic Stem Cells to Express Progranulin</h3>
+<p>At Stanford’s Gomez-Ospina Lab, I studied progranulin expression in blood-forming stem cells.</p>
+<div class="links"><a href="assets/research-poster.png" target="_blank" rel="noopener">Poster</a></div></li>
+</ul>
+</section>
+<section class="work background">
+<h2>background</h2>
+<ul>
+<li><strong>Cal Poly</strong>: B.S. in Computer Science, expected 2028.</li>
+<li><strong>Hack4Impact</strong>: Tech Lead.</li>
+<li><strong>CodeBox</strong>: Former Project Lead.</li>
+<li><strong>Bioinformatics at Cal Poly</strong>: Researcher developing and evaluating variant prediction models.</li>
+<li><strong>Stanford Gomez-Ospina Lab</strong>: Student Researcher. Stem-cell and CRISPR research.</li>
+</ul>
+</section>
+<section class="readings">
+<h2>recent readings</h2>
+<ul>
+<li><a href="https://www.nature.com/articles/s41586-025-10014-0">Advancing regulatory variant effect prediction with AlphaGenome</a>
+<small>Avsec et al. · Nature, 2026</small></li>
+<li><a href="https://pubmed.ncbi.nlm.nih.gov/37733863/">Accurate proteome-wide missense variant effect prediction with AlphaMissense</a>
+<small>Cheng et al. · Science, 2023</small></li>
+<li><a href="https://arxiv.org/abs/2210.03629">ReAct: Synergizing Reasoning and Acting in Language Models</a>
+<small>Yao et al. · ICLR, 2023</small></li>
+</ul>
+</section>
+</main>
   <script>
     if (window.location.origin === 'https://jaydon.is-a.dev') {
       window.va = window.va || function () {
